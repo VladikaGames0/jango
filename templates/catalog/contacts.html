@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+
+{% block title %}Контакты{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1 class="mb-4">Наши контакты</h1>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi-geo-alt"></i> Адрес</h5>
+                <p class="card-text">
+                    г. Москва, ул. Примерная, д. 123<br>
+                    Бизнес-центр "Примерный", офис 456
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi-telephone"></i> Телефоны</h5>
+                <p class="card-text">
+                    <strong>Отдел продаж:</strong> +7 (495) 123-45-67<br>
+                    <strong>Техническая поддержка:</strong> +7 (495) 765-43-21<br>
+                    <strong>Факс:</strong> +7 (495) 987-65-43
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi-envelope"></i> Электронная почта</h5>
+                <p class="card-text">
+                    <strong>Общие вопросы:</strong> info@catalog.ru<br>
+                    <strong>Поддержка:</strong> support@catalog.ru<br>
+                    <strong>Партнерство:</strong> partner@catalog.ru
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi-clock"></i> Часы работы</h5>
+                <p class="card-text">
+                    <strong>Пн-Пт:</strong> 9:00 - 18:00<br>
+                    <strong>Сб:</strong> 10:00 - 16:00<br>
+                    <strong>Вс:</strong> выходной
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="bi-map"></i> Как добраться</h5>
+                <p class="card-text">
+                    От метро "Примерная" 5 минут пешком. Или на автобусе №123 до остановки "Бизнес-центр".
+                </p>
+                <div class="ratio ratio-16x9">
+                    <!-- Здесь можно вставить карту -->
+                    <div class="bg-light d-flex align-items-center justify-content-center">
+                        <p class="text-muted mb-0">Здесь будет карта</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

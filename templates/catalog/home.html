@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="jumbotron bg-light p-5 rounded">
+            <h1 class="display-4">Добро пожаловать в наш каталог!</h1>
+            <p class="lead">Здесь вы найдете лучшие товары по выгодным ценам.</p>
+            <hr class="my-4">
+            <p>Используйте навигацию для просмотра контактной информации или перейдите к каталогу товаров.</p>
+            <a class="btn btn-primary btn-lg" href="#" role="button">Посмотреть каталог</a>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="bi-truck display-4 text-primary mb-3"></i>
+                <h5 class="card-title">Быстрая доставка</h5>
+                <p class="card-text">Доставка по всей России в течение 2-5 дней.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="bi-shield-check display-4 text-success mb-3"></i>
+                <h5 class="card-title">Гарантия качества</h5>
+                <p class="card-text">Все товары проходят строгий контроль качества.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body text-center">
+                <i class="bi-headset display-4 text-info mb-3"></i>
+                <h5 class="card-title">Поддержка 24/7</h5>
+                <p class="card-text">Круглосуточная поддержка наших клиентов.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
